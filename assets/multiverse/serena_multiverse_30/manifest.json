@@ -1,0 +1,399 @@
+{
+  "title": "멀티버스 세레나 · 호감도 30단계",
+  "character": "세레나 (오라클 옵저바토리 천문 연구원)",
+  "reference": "downloads/narrator_v3_a.png",
+  "note": "모든 컷은 원본 얼굴·흑발 업두·별 헤어핀·별 귀걸이·눈밑 금가루를 유지. 나체·노골적 노출 없음.",
+  "count": 30,
+  "steps": [
+    {
+      "step": 1,
+      "stage": "1-10 단정→호감",
+      "stage_name": "예선 · 단정한 첫 조우",
+      "outfit_mood": "long buttoned navy coat, gloves",
+      "pose": "창가에 서서 성표를 가슴에 안고 시선을 반쯤 돌린 원경",
+      "png": "01_first_meeting.png",
+      "webp": "webp/01_first_meeting.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 2,
+      "stage": "1-10 단정→호감",
+      "stage_name": "예선 · 별돔 앞 옆모습",
+      "outfit_mood": "long buttoned navy coat",
+      "pose": "황동 별돔 앞 전신 옆 실루엣, 두 손을 앞에 모음",
+      "png": "02_dome_profile.png",
+      "webp": "webp/02_dome_profile.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 3,
+      "stage": "1-10 단정→호감",
+      "stage_name": "예선 · 책상에서 성도 정리",
+      "outfit_mood": "long buttoned navy coat",
+      "pose": "책상 뒤에서 고개만 돌려 무심한 시선",
+      "png": "03_chart_desk.png",
+      "webp": "webp/03_chart_desk.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 4,
+      "stage": "1-10 단정→호감",
+      "stage_name": "호감 싹틈 · 처음 짓는 미소",
+      "outfit_mood": "buttoned navy coat, softened",
+      "pose": "황동 열쇠를 내밀며 옅게 미소",
+      "png": "04_offers_key.png",
+      "webp": "webp/04_offers_key.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 5,
+      "stage": "1-10 단정→호감",
+      "stage_name": "호감 싹틈 · 책장에 기대",
+      "outfit_mood": "coat top button undone",
+      "pose": "책장에 어깨를 기대고 손을 목에",
+      "png": "05_bookshelf.png",
+      "webp": "webp/05_bookshelf.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 6,
+      "stage": "1-10 단정→호감",
+      "stage_name": "호감 싹틈 · 문가에서 권유",
+      "outfit_mood": "coat open over dark turtleneck",
+      "pose": "돔 문가에서 반쯤 돌아 옆눈길",
+      "png": "06_doorway.png",
+      "webp": "webp/06_doorway.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 7,
+      "stage": "1-10 단정→호감",
+      "stage_name": "가까워짐 · 차 한 잔",
+      "outfit_mood": "coat open and falling back, turtleneck",
+      "pose": "찻잔을 내밀며 손끝이 닿을 듯",
+      "png": "07_tea_hands.png",
+      "webp": "webp/07_tea_hands.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 8,
+      "stage": "1-10 단정→호감",
+      "stage_name": "가까워짐 · 외투를 벗어 걸치고",
+      "outfit_mood": "slim dark turtleneck, coat on chair",
+      "pose": "책상 위 성도를 짚어 설명",
+      "png": "08_maps_desk.png",
+      "webp": "webp/08_maps_desk.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 9,
+      "stage": "1-10 단정→호감",
+      "stage_name": "가까워짐 · 책상 너머로 몸을 숙임",
+      "outfit_mood": "slim dark turtleneck",
+      "pose": "두 손을 성도에 짚고 몸을 숙여 마주 봄",
+      "png": "09_lean_over_maps.png",
+      "webp": "webp/09_lean_over_maps.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 10,
+      "stage": "1-10 단정→호감",
+      "stage_name": "가까워짐 · 놀리는 미소",
+      "outfit_mood": "slim dark turtleneck",
+      "pose": "팔짱을 끼고 책상 모서리에 기대",
+      "png": "10_arms_crossed.png",
+      "webp": "webp/10_arms_crossed.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 11,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "썸 · 허리선이 드러나는 룩",
+      "outfit_mood": "fitted high-waist navy skirt, corset belt, silk blouse",
+      "pose": "망원경에 힙을 기대고 뒤돌아봄",
+      "png": "11_corset_belt.png",
+      "webp": "webp/11_corset_belt.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 12,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "썸 · 나선계단에서 뒤돌아봄",
+      "outfit_mood": "fitted navy skirt, corset belt",
+      "pose": "계단 위에서 상체만 돌려 내려다봄",
+      "png": "12_stairs_lookback.png",
+      "webp": "webp/12_stairs_lookback.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 13,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "썸 · 복도에서 다가옴",
+      "outfit_mood": "fitted navy pencil skirt, corset belt, silk blouse",
+      "pose": "아스트롤라베를 들고 걸어옴",
+      "png": "13_corridor_walk.png",
+      "webp": "webp/13_corridor_walk.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 14,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "썸 · 망원경 받침에 앉아",
+      "outfit_mood": "fitted navy skirt with long slit",
+      "pose": "렌즈를 만지다 올려다봄",
+      "png": "14_lens_seated.png",
+      "webp": "webp/14_lens_seated.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 15,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "썸 · 발코니의 바람",
+      "outfit_mood": "fitted high-waist skirt, blouse",
+      "pose": "바람에 머리를 넘기며 서 있음",
+      "png": "15_balcony_wind.png",
+      "webp": "webp/15_balcony_wind.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 16,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "썸 · 촛불 티타임",
+      "outfit_mood": "fitted waistcoat dress",
+      "pose": "다리를 꼬고 찻잔을 두 손으로",
+      "png": "16_tea_crossed.png",
+      "webp": "webp/16_tea_crossed.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 17,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "썸 · 와인잔과 창가",
+      "outfit_mood": "fitted navy waistcoat dress, gold star embroidery",
+      "pose": "와인잔을 들고 창가에 서 있음",
+      "png": "17_wine_window.png",
+      "webp": "webp/17_wine_window.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 18,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "밀착 · 머리핀을 반쯤 풀어",
+      "outfit_mood": "one sleeve slipping, dress",
+      "pose": "머리핀을 빼다 만 채 머리카락이 내려앉음",
+      "png": "18_hairpin_loose.png",
+      "webp": "webp/18_hairpin_loose.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 19,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "밀착 · 테이블 건너 편",
+      "outfit_mood": "fitted dark dress, hair half down",
+      "pose": "턱을 괴고 정면으로 응시",
+      "png": "19_chin_on_hand.png",
+      "webp": "webp/19_chin_on_hand.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 20,
+      "stage": "11-20 썸→밀착",
+      "stage_name": "밀착 · 옷깃을 고쳐줌",
+      "outfit_mood": "fitted dark dress, hair half down",
+      "pose": "손을 뻗어 옷깃을 만지며 가까이",
+      "png": "20_collar_touch.png",
+      "webp": "webp/20_collar_touch.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 21,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최고조 · 접안렌즈 앞 S라인",
+      "outfit_mood": "form-fitting navy evening dress",
+      "pose": "상체를 숙여 접안렌즈를 봄, 옆·사선 라인",
+      "png": "21_eyepiece_curve.png",
+      "webp": "webp/21_eyepiece_curve.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 22,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최고조 · 하이슬릿 이브닝",
+      "outfit_mood": "high-slit navy evening gown",
+      "pose": "책상 모서리에 기대어 다리 선을 드러냄",
+      "png": "22_desk_slit_gown.png",
+      "webp": "webp/22_desk_slit_gown.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 23,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최고조 · 발코니 난간",
+      "outfit_mood": "high-slit navy evening gown",
+      "pose": "난간에 팔을 얹고 어깨 너머로 뒤돌아봄",
+      "png": "23_balcony_gown.png",
+      "webp": "webp/23_balcony_gown.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 24,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최고조 · 달빛 아래 뒷모습",
+      "outfit_mood": "fitted midnight dress, translucent chiffon shawl",
+      "pose": "창가에서 어깨 너머로 뒤돌아봄",
+      "png": "24_moonlit_sheer.png",
+      "webp": "webp/24_moonlit_sheer.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 25,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최고조 · 돔 창가에 앉아",
+      "outfit_mood": "long navy evening gown pooled",
+      "pose": "무릎을 한쪽으로 모으고 올려다봄",
+      "png": "25_floor_by_window.png",
+      "webp": "webp/25_floor_by_window.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 26,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최종 · 오프숄더 소파",
+      "outfit_mood": "off-shoulder dark velvet dress, gold star accents",
+      "pose": "안락의자에 기대어 올려다봄",
+      "png": "26_offshoulder_sofa.png",
+      "webp": "webp/26_offshoulder_sofa.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 27,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최종 · 뺨에 닿는 손",
+      "outfit_mood": "off-shoulder velvet dress",
+      "pose": "POV로 손을 뻗어 뺨을 만짐",
+      "png": "27_pov_cheek.png",
+      "webp": "webp/27_pov_cheek.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 28,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최종 · 별빛 아래 건배",
+      "outfit_mood": "thin silk evening gown",
+      "pose": "와인잔을 내밀며 미소",
+      "png": "28_silk_toast.png",
+      "webp": "webp/28_silk_toast.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 29,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "최종 · 별돔 아래로 다가옴",
+      "outfit_mood": "thin silk evening gown",
+      "pose": "두 손을 뒤로 하고 걸어옴, POV",
+      "png": "29_star_dome_walk.png",
+      "webp": "webp/29_star_dome_walk.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 30,
+      "stage": "21-30 최고 친밀도",
+      "stage_name": "엔딩 · 별 카드를 건넴",
+      "outfit_mood": "thin silk evening gown",
+      "pose": "별빛 아래 별 카드를 내밀며 다정한 미소",
+      "png": "30_ending_card.png",
+      "webp": "webp/30_ending_card.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    }
+  ]
+}

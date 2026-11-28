@@ -1,0 +1,410 @@
+{
+  "title": "멀티버스 세레나 · 호감도 31~60단계 (니케풍)",
+  "character": "세레나 (오라클 옵저바토리 천문 연구원)",
+  "reference": "downloads/narrator_v3_a.png",
+  "note": "모든 컷은 원본 narrator_v3_a.png를 --edit로 직접 참조해 얼굴·성인 비율을 유지. 흑발은 반묶음/내린 머리/업두 혼용, 별 헤어핀·별 드롭 귀걸이·눈 밑 금가루 유지. 나체·유두/성기 노출·성행위 없음(백리스·사이드 컷아웃·언더 컷아웃·하이슬릿·시스루 로브는 모두 가슴과 골반을 불투명 원단으로 덮은 15세 이용가 서브컬처 게임 선).",
+  "spec": {
+    "count": 30,
+    "png_size": "1086×1448",
+    "aspect": "3:4 세로",
+    "webp_quality": 88
+  },
+  "stages": {
+    "31-40": "대담한 백리스 & 니케 시그니처 뒤태",
+    "41-50": "피트한 바디수트·코르셋 슬립 & 프라이빗 라운지",
+    "51-60": "최고 친밀도 하이라이트 · 엔딩"
+  },
+  "count": 30,
+  "steps": [
+    {
+      "step": 31,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 백리스 홀터 & 망원경",
+      "outfit_mood": "backless navy halter-neck gown, gold star chain at nape",
+      "pose": "망원경 경통에 두 손을 얹고 상체를 숙여 등·허리 라인을 드러낸 뒤태, 고개만 돌려 응시",
+      "png": "31_backless_halter_telescope.png",
+      "webp": "webp/31_backless_halter_telescope.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 32,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 난간에 기대 아치",
+      "outfit_mood": "backless navy silk gown, low draped back",
+      "pose": "돌 난간에 팔뚝을 얹고 허리를 살짝 젖힌 뒤태, 옆얼굴만 보임",
+      "png": "32_balcony_railing_back_arch.png",
+      "webp": "webp/32_balcony_railing_back_arch.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 33,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 딥 사이드 슬릿",
+      "outfit_mood": "backless gown with deep side slit, gold ankle straps",
+      "pose": "돔 슬릿 쪽으로 걸어가며 어깨 너머로 뒤돌아봄, 다리 라인 노출",
+      "png": "33_side_slit_walk_back.png",
+      "webp": "webp/33_side_slit_walk_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 34,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 책상에 손 짚고",
+      "outfit_mood": "backless navy halter gown, gold star hairpin",
+      "pose": "성도가 깔린 책상에 두 손을 짚고 몸을 숙인 뒤태, 어깨 너머 시선",
+      "png": "34_desk_back_lean_chart.png",
+      "webp": "webp/34_desk_back_lean_chart.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 35,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 목덜미로 머리 넘기기",
+      "outfit_mood": "backless navy gown, long star drop earrings",
+      "pose": "뒤에서 본 상반신, 한 손으로 목덜미의 머리를 쓸어 올리며 옆얼굴 노출",
+      "png": "35_nape_hair_lift_back.png",
+      "webp": "webp/35_nape_hair_lift_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 36,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 황동 사다리",
+      "outfit_mood": "fitted navy gown, slit, bare back",
+      "pose": "돔 상부 황동 사다리를 오르며 뒤돌아 내려다봄",
+      "png": "36_ladder_climb_back.png",
+      "webp": "webp/36_ladder_climb_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 37,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 혼천의 고리 사이",
+      "outfit_mood": "backless navy gown, gold arm cuffs",
+      "pose": "거대한 황동 혼천의 고리 안에 서서 두 팔을 살짝 들어 고리에 손을 얹은 뒤태",
+      "png": "37_armillary_rings_back.png",
+      "webp": "webp/37_armillary_rings_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 38,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 창가 실루엣",
+      "outfit_mood": "backless gown beneath a sheer curtain of light",
+      "pose": "아치 창 앞 역광 실루엣, 뒤에서 본 전신",
+      "png": "38_window_sheer_silhouette.png",
+      "webp": "webp/38_window_sheer_silhouette.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 39,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 장갑을 벗으며",
+      "outfit_mood": "backless navy gown with slim side cutouts, long evening gloves",
+      "pose": "긴 장갑을 팔에서 벗겨 내리며 소파 팔걸이에 걸터앉은 뒤태",
+      "png": "39_glove_peel_chaise_back.png",
+      "webp": "webp/39_glove_peel_chaise_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 40,
+      "stage": "31-40 대담한 백리스·뒤태",
+      "stage_name": "31-40 대담한 백리스·뒤태 · 허리 디테일",
+      "outfit_mood": "backless navy gown, gold star chain at the waist",
+      "pose": "허리~등 아래를 담은 타이트 크롭, 홀터 매듭과 금 사슬 디테일",
+      "png": "40_lower_back_halter_knot.png",
+      "webp": "webp/40_lower_back_halter_knot.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 41,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 관측복 바디수트",
+      "outfit_mood": "form-fitting navy bodysuit, gold piping, side & under-bust cutouts, thigh-high stockings, boots",
+      "pose": "망원경 옆에 서서 한 손을 허리에, 전신",
+      "png": "41_bodysuit_uniform_full.png",
+      "webp": "webp/41_bodysuit_uniform_full.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 42,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 코르셋 슬립 & 스타킹",
+      "outfit_mood": "navy corset with gold star embroidery & side cutouts, opaque thigh-high stockings",
+      "pose": "의자에 앉아 한쪽 다리를 올려 스타킹을 정리",
+      "png": "42_corset_stocking_seated.png",
+      "webp": "webp/42_corset_stocking_seated.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 43,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 시스루 로브",
+      "outfit_mood": "sheer silk robe over a satin slip, held closed at the chest",
+      "pose": "발코니 문가에서 로브를 여미고 뒤돌아봄",
+      "png": "43_sheer_robe_balcony_door.png",
+      "webp": "webp/43_sheer_robe_balcony_door.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 44,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 소파 가장자리",
+      "outfit_mood": "halter navy satin slip with long side cutout, gold star pendant",
+      "pose": "소파 가장자리에 걸터앉아 한 손으로 뒤를 짚고 기대 올려다봄, S라인",
+      "png": "44_lounge_sofa_edge_front.png",
+      "webp": "webp/44_lounge_sofa_edge_front.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 45,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 뒤에서 본 S라인",
+      "outfit_mood": "satin slip pooling, sheer robe slipped off the shoulders",
+      "pose": "러그 위에 무릎을 세우고 앉은 뒤모습, 허리~힙 S라인",
+      "png": "45_lounge_rug_sline_back.png",
+      "webp": "webp/45_lounge_rug_sline_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 46,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 침대 가장자리",
+      "outfit_mood": "lace-trimmed navy slip with side cutouts, silk robe open over it",
+      "pose": "침대 가장자리에 앉아 무릎을 모으고 촛불을 바라봄",
+      "png": "46_bed_edge_candlelight.png",
+      "webp": "webp/46_bed_edge_candlelight.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 47,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 어깨로 흘러내린 로브",
+      "outfit_mood": "sheer robe slipped off one shoulder, satin slip beneath",
+      "pose": "어깨 너머로 로브가 흘러내린 채 뒤돌아봄",
+      "png": "47_robe_slip_shoulder_turn.png",
+      "webp": "webp/47_robe_slip_shoulder_turn.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 48,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 스타킹 디테일",
+      "outfit_mood": "opaque thigh-high stocking, gold star garter, heeled foot",
+      "pose": "허벅지 위 스타킹 밴드와 금 별 가터를 손으로 정리하는 디테일",
+      "png": "48_stocking_garter_detail.png",
+      "webp": "webp/48_stocking_garter_detail.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 49,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 거울 앞",
+      "outfit_mood": "silk robe open over navy slip with side cutouts, hair down",
+      "pose": "황동 거울 앞 바닥에 앉아 등을 보인 채 고개만 돌림",
+      "png": "49_floor_mirror_back.png",
+      "webp": "webp/49_floor_mirror_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 50,
+      "stage": "41-50 바디수트·코르셋 라운지",
+      "stage_name": "41-50 바디수트·코르셋 라운지 · 코르셋 끈",
+      "outfit_mood": "navy corset, hand at the lacing at her back",
+      "pose": "뒤에서 본 코르셋 허리끈을 손으로 풀며 어깨 너머",
+      "png": "50_corset_lacing_back.png",
+      "webp": "webp/50_corset_lacing_back.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 51,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 1인칭 초근접",
+      "outfit_mood": "thin navy silk slip dress with slim side cutout",
+      "pose": "1인칭 시점 초근접, 눈을 반쯤 감고 시선을 맞춤",
+      "png": "51_pov_silk_slip_close.png",
+      "webp": "webp/51_pov_silk_slip_close.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 52,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 뺨에 닿는 손",
+      "outfit_mood": "navy gown with black lace overlay & side cutouts",
+      "pose": "1인칭 시점, 손을 뻗어 뺨에 닿는 순간",
+      "png": "52_pov_lace_hand_cheek.png",
+      "webp": "webp/52_pov_lace_hand_cheek.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 53,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 침상 위 시선",
+      "outfit_mood": "navy silk slip with under-bust & side cutouts",
+      "pose": "1인칭으로 내려다본 침상, 베개에 기대 올려다보는 얼굴",
+      "png": "53_pillow_pov_above.png",
+      "webp": "webp/53_pillow_pov_above.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 54,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 달빛 아래 뒤돌아보기",
+      "outfit_mood": "silk slip, hair down",
+      "pose": "달빛 아래 창가에서 뒤돌아 머리를 넘기는 백뷰 엔딩",
+      "png": "54_moonlit_back_hair_sweep.png",
+      "webp": "webp/54_moonlit_back_hair_sweep.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 55,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 달과 실루엣",
+      "outfit_mood": "sheer navy gown",
+      "pose": "거대한 달을 배경으로 한 전신 실루엣, 뒤돌아봄",
+      "png": "55_moon_window_full_silhouette.png",
+      "webp": "webp/55_moon_window_full_silhouette.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 56,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 이마를 맞댄",
+      "outfit_mood": "navy silk gown, lace sleeves",
+      "pose": "1인칭 시점, 이마를 맞대고 눈을 감은 순간",
+      "png": "56_forehead_touch_pov.png",
+      "webp": "webp/56_forehead_touch_pov.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 57,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 뒤에서 안은 채",
+      "outfit_mood": "navy silk slip with low draped back",
+      "pose": "뒤에서 안긴 채 별돔을 함께 올려다보는 구도",
+      "png": "57_embrace_from_behind_dome.png",
+      "webp": "webp/57_embrace_from_behind_dome.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 58,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 샴페인 빛 별 아래",
+      "outfit_mood": "navy silk gown with side cutouts, halter neck, gold star jewelry",
+      "pose": "샴페인 금빛 별빛 아래에서 잔을 나란히 들고 마주 봄",
+      "png": "58_champagne_star_ending.png",
+      "webp": "webp/58_champagne_star_ending.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 59,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 문가의 마지막 시선",
+      "outfit_mood": "silk gown, robe over the arm",
+      "pose": "아치 문가에서 어깨 너머로 마지막으로 뒤돌아봄",
+      "png": "59_doorway_last_look.png",
+      "webp": "webp/59_doorway_last_look.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "step": 60,
+      "stage": "51-60 최고 친밀도·엔딩",
+      "stage_name": "51-60 최고 친밀도·엔딩 · 엔딩 카드",
+      "outfit_mood": "champagne silk gown with side cutouts, halter neck, gold star hairpin",
+      "pose": "별빛이 쏟아지는 돔 아래에서 손을 내밀며 다정하게 미소",
+      "png": "60_final_star_goodnight.png",
+      "webp": "webp/60_final_star_goodnight.webp",
+      "size": [
+        1086,
+        1448
+      ]
+    }
+  ]
+}

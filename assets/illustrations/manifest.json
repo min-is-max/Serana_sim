@@ -1,0 +1,96 @@
+{
+  "character": "Serena",
+  "observatory": "Oracle Observatory",
+  "sprites": [
+    {
+      "id": "01_observatory_welcome",
+      "filename": "01_observatory_welcome.webp",
+      "path": "/images/serena/01_observatory_welcome.webp",
+      "description": "천문대 유리 돔 맞이/인트로"
+    },
+    {
+      "id": "02_fate_threads",
+      "filename": "02_fate_threads.webp",
+      "path": "/images/serena/02_fate_threads.webp",
+      "description": "금빛 운명의 실타래 엮기"
+    },
+    {
+      "id": "03_listening",
+      "filename": "03_listening.webp",
+      "path": "/images/serena/03_listening.webp",
+      "description": "고민 경청 · 사색"
+    },
+    {
+      "id": "04_tarot_present",
+      "filename": "04_tarot_present.webp",
+      "path": "/images/serena/04_tarot_present.webp",
+      "description": "타로 카드 제시"
+    },
+    {
+      "id": "05_orbit_reading",
+      "filename": "05_orbit_reading.webp",
+      "path": "/images/serena/05_orbit_reading.webp",
+      "description": "정면 시선 · 궤도 팩폭"
+    },
+    {
+      "id": "06_warm_smile",
+      "filename": "06_warm_smile.webp",
+      "path": "/images/serena/06_warm_smile.webp",
+      "description": "따뜻한 미소 · 공감"
+    },
+    {
+      "id": "07_writing_quill",
+      "filename": "07_writing_quill.webp",
+      "path": "/images/serena/07_writing_quill.webp",
+      "description": "황금 펜 · 별자리 기록"
+    },
+    {
+      "id": "08_telescope_gaze",
+      "filename": "08_telescope_gaze.webp",
+      "path": "/images/serena/08_telescope_gaze.webp",
+      "description": "망원경 관측 · 시선"
+    },
+    {
+      "id": "09_secret_whisper",
+      "filename": "09_secret_whisper.webp",
+      "path": "/images/serena/09_secret_whisper.webp",
+      "description": "비밀 신탁 속삭임"
+    },
+    {
+      "id": "10_compass_timing",
+      "filename": "10_compass_timing.webp",
+      "path": "/images/serena/10_compass_timing.webp",
+      "description": "천문 회중시계 · 타이밍"
+    },
+    {
+      "id": "11_tea_break",
+      "filename": "11_tea_break.webp",
+      "path": "/images/serena/11_tea_break.webp",
+      "description": "찻잔 · 여유로운 사색"
+    },
+    {
+      "id": "12_gentle_warning",
+      "filename": "12_gentle_warning.webp",
+      "path": "/images/serena/12_gentle_warning.webp",
+      "description": "진지한 경고 · 함정 짚기"
+    },
+    {
+      "id": "13_surprised_aha",
+      "filename": "13_surprised_aha.webp",
+      "path": "/images/serena/13_surprised_aha.webp",
+      "description": "흥미로운 별의 모순 발견"
+    },
+    {
+      "id": "14_blessing_orb",
+      "filename": "14_blessing_orb.webp",
+      "path": "/images/serena/14_blessing_orb.webp",
+      "description": "달빛 구체 · 리포트 완성 축복"
+    },
+    {
+      "id": "15_farewell_moon",
+      "filename": "15_farewell_moon.webp",
+      "path": "/images/serena/15_farewell_moon.webp",
+      "description": "초승달 아래 배웅 · 작별"
+    }
+  ]
+}

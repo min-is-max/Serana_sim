@@ -1,0 +1,588 @@
+{
+  "title": "멀티버스 세레나 · 호감도 61~100단계 (니케풍 · 40종)",
+  "character": "세레나 (오라클 옵저바토리 천문 연구원)",
+  "reference": "downloads/narrator_v3_a.png",
+  "note": "모든 컷은 원본 narrator_v3_a.png를 --edit로 직접 참조해 얼굴·성인 비율을 유지. 흑발은 반묶음/내린 머리/업두 혼용, 별 헤어핀·별 드롭 귀걸이·눈 밑 금가루 유지. 체형은 요청대로 글래머러스한 아워글래스(풍만한 가슴·잘록한 허리·넓은 힙)로 보정. 나체·유두/성기 노출·성행위 없음, 아헤가오/눈을 치켜뜨고 입을 벌린 성적 흥분 표정 없음. 백리스·사이드 컷아웃·하이슬릿·시스루 숄은 모두 가슴과 골반을 불투명 원단으로 덮은 15세 이용가 서브컬처 게임 선.",
+  "spec": {
+    "count": 40,
+    "png_size": "1086×1448",
+    "aspect": "3:4 세로",
+    "webp_quality": 88
+  },
+  "stages": {
+    "61-70": "수줍은 홍조 · 천문대 관측·망원경·난간 뒤태",
+    "71-80": "피트한 네이비·골드 바디수트/코르셋 · 당황·새침 표정",
+    "81-90": "프라이빗 라운지·소파·거울 · 컷아웃/백리스 드레스",
+    "91-100": "달빛·촛불 아래 다정하고 매혹적인 클로즈업·전신 엔딩"
+  },
+  "expressions_used": [
+    "수줍은 홍조",
+    "시선 회피",
+    "입술 깨물기/뾰로통",
+    "깜짝 놀란 두 볼 홍조",
+    "나른하고 다정한 미소"
+  ],
+  "count": 40,
+  "steps": [
+    {
+      "step": 61,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "deep navy halter gown, gold star embroidery, low draped back",
+      "pose": "망원경 아이피스에 상체를 기울여 어깨 너머로 뒤돌아보는 홍조",
+      "png": "61_telescope_eyepiece_blush.png",
+      "webp": "webp/61_telescope_eyepiece_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 144690
+    },
+    {
+      "step": 62,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "fitted navy halter gown, gold star chain across the bare back",
+      "pose": "망원경 경통 옆에서 뒤돌아보는 뒤태, 귀까지 붉은 홍조",
+      "png": "62_telescope_barrel_back_blush.png",
+      "webp": "webp/62_telescope_barrel_back_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 155366
+    },
+    {
+      "step": 63,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "navy silk gown, deep draped back, gold star embroidery",
+      "pose": "돌 난간에 서서 어깨 너머로 시선, 수줍은 미소",
+      "png": "63_railing_back_glance_blush.png",
+      "webp": "webp/63_railing_back_glance_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 146708
+    },
+    {
+      "step": 64,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "fitted navy halter dress, gold star seams, side slit",
+      "pose": "돔 슬릿 바람 속 옆모습, 머리카락을 쓸어 넘기며 부끄러운 표정",
+      "png": "64_dome_slit_railing_shy.png",
+      "webp": "webp/64_dome_slit_railing_shy.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 203050
+    },
+    {
+      "step": 65,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "navy gown, low back, gold star embroidery",
+      "pose": "성도 테이블에 상체를 숙이고 돌아보는 뒤태, 입술을 깨무는 홍조",
+      "png": "65_starchart_table_lean_blush.png",
+      "webp": "webp/65_starchart_table_lean_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 176850
+    },
+    {
+      "step": 66,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "navy gown, gold star embroidery, draped cowl back",
+      "pose": "파인더 스코프를 두 손으로 조정하며 옆으로 흘기는 시선",
+      "png": "66_lens_adjust_bend_shy.png",
+      "webp": "webp/66_lens_adjust_bend_shy.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 150182
+    },
+    {
+      "step": 67,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "navy halter gown, gold star seams, high side slit",
+      "pose": "나선 계단에서 내려다보며 놀란 듯 두 볼이 붉어진 표정",
+      "png": "67_observatory_stair_lookdown_fluster.png",
+      "webp": "webp/67_observatory_stair_lookdown_fluster.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 155824
+    },
+    {
+      "step": 68,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "navy knit dress, gold star embroidery, long sleeves",
+      "pose": "창턱에 걸터앉아 무릎에 턱을 대고 올려다보는 뾰로통 홍조",
+      "png": "68_window_ledge_seated_blush.png",
+      "webp": "webp/68_window_ledge_seated_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 141342
+    },
+    {
+      "step": 69,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "navy satin gown, gold star embroidery, low back",
+      "pose": "혼천의 고리 안에서 고리에 손을 얹고 내려보는 수줍은 시선",
+      "png": "69_armillary_shy_glance.png",
+      "webp": "webp/69_armillary_shy_glance.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 198062
+    },
+    {
+      "step": 70,
+      "stage": "61-70",
+      "stage_name": "61-70 수줍은 홍조 · 천문대 관측·망원경·난간",
+      "outfit_mood": "navy gown, deep draped back, gold star chain",
+      "pose": "금빛 별가루 역광 속에서 목덜미 머리를 들어 뒤돌아보는 홍조",
+      "png": "70_star_dust_turn_blush.png",
+      "webp": "webp/70_star_dust_turn_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 129606
+    },
+    {
+      "step": 71,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "form-fitting navy bodysuit, gold piping, peplum, thigh-high stockings, boots",
+      "pose": "망원경 옆 전신, 한 손을 허리에 얹고 수줍게 미소",
+      "png": "71_bodysuit_full_shy_waist.png",
+      "webp": "webp/71_bodysuit_full_shy_waist.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 230040
+    },
+    {
+      "step": 72,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "navy brocade corset with gold star lacing, long opaque skirt",
+      "pose": "팔짱을 끼고 어깨를 올린 채 새침하게 훔쳐보는 표정",
+      "png": "72_corset_flustered_arms.png",
+      "webp": "webp/72_corset_flustered_arms.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 188784
+    },
+    {
+      "step": 73,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "form-fitting navy bodysuit, gold piping, short peplum, stockings",
+      "pose": "망원경에 어깨를 기대고 입술을 깨무는 뾰로통 표정",
+      "png": "73_bodysuit_telescope_pout.png",
+      "webp": "webp/73_bodysuit_telescope_pout.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 126682
+    },
+    {
+      "step": 74,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "form-fitting navy bodysuit, gold star piping, wrapped peplum",
+      "pose": "황동 스툴에 앉아 다리를 꼬고 얼굴을 돌려 보이는 홍조",
+      "png": "74_bodysuit_stool_avert.png",
+      "webp": "webp/74_bodysuit_stool_avert.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 186950
+    },
+    {
+      "step": 75,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "navy satin corset, gold star embroidery, long evening gloves",
+      "pose": "두 손을 가슴 앞으로 올리며 깜짝 놀란 표정, 두 볼 홍조",
+      "png": "75_corset_gloves_surprised.png",
+      "webp": "webp/75_corset_gloves_surprised.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 181654
+    },
+    {
+      "step": 76,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "navy bodysuit, gold star piping, short structured skirt",
+      "pose": "황동 거울 앞에서 헤어핀을 만지며 거울 속 자신을 보는 수줍은 표정",
+      "png": "76_mirror_bodysuit_shy.png",
+      "webp": "webp/76_mirror_bodysuit_shy.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 193626
+    },
+    {
+      "step": 77,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "navy bodysuit, sheer star cape, thigh-high stockings",
+      "pose": "금별 망토를 어깨에 두르고 뒤돌아보는 백뷰",
+      "png": "77_bodysuit_sheer_cape_shoulder.png",
+      "webp": "webp/77_bodysuit_sheer_cape_shoulder.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 153512
+    },
+    {
+      "step": 78,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "navy corset dress, gold star boning, sweetheart neckline",
+      "pose": "턱 근처에 손을 올리고 입술을 깨무는 3/4 클로즈",
+      "png": "78_corset_lipbite_threequarter.png",
+      "webp": "webp/78_corset_lipbite_threequarter.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 168746
+    },
+    {
+      "step": 79,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "navy bodysuit, gold star piping, opaque stockings, boots",
+      "pose": "책상 모서리에 걸터앉아 손을 뒤로 짚고 올려다보는 당황한 표정",
+      "png": "79_desk_edge_bodysuit_flustered.png",
+      "webp": "webp/79_desk_edge_bodysuit_flustered.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 196264
+    },
+    {
+      "step": 80,
+      "stage": "71-80",
+      "stage_name": "71-80 피트 바디수트·코르셋 · 당황·새침",
+      "outfit_mood": "fitted navy bodysuit, gold star piping, peplum",
+      "pose": "성도 바닥 위 전신, 두 손을 뒤로 모으고 수줍게 기뻐하는 미소",
+      "png": "80_observatory_floor_bodysuit_smile.png",
+      "webp": "webp/80_observatory_floor_bodysuit_smile.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 242420
+    },
+    {
+      "step": 81,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy satin halter dress, waist side cutouts",
+      "pose": "벨벳 소파에 기대 로맨틱한 시선과 옅은 홍조",
+      "png": "81_sofa_cutout_romantic_blush.png",
+      "webp": "webp/81_sofa_cutout_romantic_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 89722
+    },
+    {
+      "step": 82,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy backless gown, gold star embroidery, long train",
+      "pose": "황동 거울 앞에서 등을 보이고 어깨 너머로 미소",
+      "png": "82_mirror_backless_shoulder.png",
+      "webp": "webp/82_mirror_backless_shoulder.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 222836
+    },
+    {
+      "step": 83,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy satin slip dress, waist cutouts, sheer star shawl",
+      "pose": "셰즈 롱에 비스듬히 누워 나른한 시선",
+      "png": "83_chaise_recline_cutout.png",
+      "webp": "webp/83_chaise_recline_cutout.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 169030
+    },
+    {
+      "step": 84,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy backless gown, high halter front, train",
+      "pose": "라운지 아치창 커튼을 걷으며 뒤돌아보는 홍조",
+      "png": "84_lounge_window_backless_blush.png",
+      "webp": "webp/84_lounge_window_backless_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 159666
+    },
+    {
+      "step": 85,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy satin dress, waist cutout, gold star embroidery, sheer shawl",
+      "pose": "러그 위에 무릎을 세우고 앉아 올려다보는 홍조",
+      "png": "85_rug_seated_lookup_blush.png",
+      "webp": "webp/85_rug_seated_lookup_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 197902
+    },
+    {
+      "step": 86,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy cutout dress, open waist panels, high halter neck",
+      "pose": "디캔터로 와인을 따르며 수줍게 웃는 3/4",
+      "png": "86_pour_wine_cutout_smile.png",
+      "webp": "webp/86_pour_wine_cutout_smile.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 152554
+    },
+    {
+      "step": 87,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy backless gown, gold star embroidery, long train",
+      "pose": "벨벳 커튼을 걷고 다정하게 초대하는 시선",
+      "png": "87_curtain_backless_romantic.png",
+      "webp": "webp/87_curtain_backless_romantic.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 171794
+    },
+    {
+      "step": 88,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy satin corset slip, side cutouts, silk robe",
+      "pose": "소파 팔걸이에 앉아 뾰로통한 홍조",
+      "png": "88_sofa_arm_corset_slip.png",
+      "webp": "webp/88_sofa_arm_corset_slip.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 133386
+    },
+    {
+      "step": 89,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy backless evening gown, gold star embroidery, train",
+      "pose": "거울 앞에서 귀걸이를 만지며 실물과 반영이 함께 잡히는 구도",
+      "png": "89_mirror_reflection_backless.png",
+      "webp": "webp/89_mirror_reflection_backless.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 185886
+    },
+    {
+      "step": 90,
+      "stage": "81-90",
+      "stage_name": "81-90 프라이빗 라운지 · 컷아웃·백리스",
+      "outfit_mood": "navy high-neck gown, gold star embroidery",
+      "pose": "촛불 옆 상반신 클로즈업, 시선을 피하는 홍조",
+      "png": "90_candle_closeup_blush.png",
+      "webp": "webp/90_candle_closeup_blush.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 145038
+    },
+    {
+      "step": 91,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy dress, gold star details, star brooch",
+      "pose": "달빛 창가 클로즈업, 다정한 미소",
+      "png": "91_moonlight_closeup_softsmile.png",
+      "webp": "webp/91_moonlight_closeup_softsmile.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 119112
+    },
+    {
+      "step": 92,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy velvet gown, gold star embroidery, long sleeves",
+      "pose": "촛불 책상에 턱을 괴고 보내는 나른하고 다정한 시선",
+      "png": "92_candlelit_fond_gaze.png",
+      "webp": "webp/92_candlelit_fond_gaze.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 164892
+    },
+    {
+      "step": 93,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy silk gown, gold star embroidery, long train",
+      "pose": "달빛 복도 전신, 손을 내밀어 초대",
+      "png": "93_moonlit_full_hand_extended.png",
+      "webp": "webp/93_moonlit_full_hand_extended.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 263484
+    },
+    {
+      "step": 94,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy high-neck gown, gold star embroidery, star pendant",
+      "pose": "1인칭 초근접, 이마를 거의 맞대고 눈을 감은 미소",
+      "png": "94_pov_close_forehead_smile.png",
+      "webp": "webp/94_pov_close_forehead_smile.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 113640
+    },
+    {
+      "step": 95,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy gown, draped back, gold star embroidery",
+      "pose": "달빛 창가에서 뒤에서 안긴 채 어깨 너머로 미소",
+      "png": "95_moonlit_embrace_silhouette.png",
+      "webp": "webp/95_moonlit_embrace_silhouette.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 125566
+    },
+    {
+      "step": 96,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy silk gown, gold star embroidery, high halter neck",
+      "pose": "관측 플랫폼 바람 속 전신, 달을 등지고 뒤돌아보는 미소",
+      "png": "96_platform_wind_full_lookback.png",
+      "webp": "webp/96_platform_wind_full_lookback.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 184352
+    },
+    {
+      "step": 97,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy backless gown, gold star embroidery, train",
+      "pose": "달을 등진 머리 위 후광, 어깨 너머 다정한 미소",
+      "png": "97_moon_halo_lookback_smile.png",
+      "webp": "webp/97_moon_halo_lookback_smile.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 156882
+    },
+    {
+      "step": 98,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy silk gown, high halter neck, gold star embroidery",
+      "pose": "돔 아래에서 회전하는 전신, 밝게 웃는 순간",
+      "png": "98_starlight_twirl_full.png",
+      "webp": "webp/98_starlight_twirl_full.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 226430
+    },
+    {
+      "step": 99,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy gown, gold star embroidery, silk shawl",
+      "pose": "촛대를 들고 아치 문가에서 마지막으로 뒤돌아보는 미소",
+      "png": "99_doorway_candle_warm_smile.png",
+      "webp": "webp/99_doorway_candle_warm_smile.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 135872
+    },
+    {
+      "step": 100,
+      "stage": "91-100",
+      "stage_name": "91-100 달빛·촛불 · 다정한 엔딩",
+      "outfit_mood": "navy silk gown with constellation embroidery, long train",
+      "pose": "돔 아래 별의 소용돌이, 가슴에 손을 얹고 손을 내미는 엔딩",
+      "png": "100_final_dome_tender_smile.png",
+      "webp": "webp/100_final_dome_tender_smile.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "webp_bytes": 300896
+    }
+  ]
+}
