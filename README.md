@@ -1,6 +1,6 @@
 # 오라클의 밤 · 세레나와의 7일
 
-**▶ 바로 플레이: https://min-is-max.github.io/serena-dating-sim/**
+**▶ 바로 플레이: https://min-is-max.github.io/Serana_sim/**
 
 천문대를 배경으로 한 한국어 비주얼 노벨(미연시) 웹게임입니다.
 빌드 없이 `index.html` 하나로 실행되는 순수 정적 사이트이며, 플레이 타임은 약 35~50분입니다.
