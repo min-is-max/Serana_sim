@@ -444,6 +444,7 @@ footer a{color:var(--text2)}
       <p>구 「16 롤붕이들 23」(2024-09-07 ~ 2025-11-14)과 신 「16 롤붕이들 24」(2026-09-01 ~ 2026-12-23)를 합친 톡방 메시지 <b>438,075개</b>(그중 분석 가능한 331,556개)를 토큰화해, <b>같은 메시지 + 앞뒤 2개 메시지(3분 이내)</b>가 함께 쓰인 문맥을 셌습니다. 그 동시출현 행렬에 <b>Shifted PPMI</b>(α=0.75, shift=1)를 적용하고 <b>Truncated SVD 48차원</b>으로 압축한 뒤 L2 정규화했습니다. 단어 사전은 <b id="aboutVocab"></b>개, 출제 풀은 <b id="aboutPool"></b>개.</p>
       <p>유사도(%)는 두 단어 벡터의 <b>코사인 유사도</b>를 <b>소수 둘째 자리</b>까지 표시한 것이고(예: 63.42%), 순위는 사전 <b id="aboutVocab2"></b>개 단어 전체 중 정답 단어와 가장 가까운 순서(1위=정답)입니다. 자모·초성(ㅋㅋ, ㄹㅇ)과 조사는 사전에서 제외했고, 문맥이 아니라 그날의 사건으로 뭉치는 단어(예: 명명백백 코퓰타파 주변)는 유사도가 100%에 가깝게 나올 수 있습니다. 조사 제거는 휴리스틱이라 일부 단어가 어색하게 잘렸을 수 있어요.</p>
       <p>출제 풀은 톡방에서 가장 자주 쓰인 상위 500개 단어입니다. 욕설·민감어·범용 필러(진짜·아니·근데·그냥 등)는 빼고, 맞히면 재밌는 방 이름·밈·챔피언·팀·생활 단어만 담았습니다. 오늘의 롤붕맨틀은 한국 시간(KST) 날짜로 고정되고, 무작위 한 판은 이 500개 중에서 무작위로 뽑습니다.</p>
+      <p>힌트는 최대 2개까지 쓸 수 있습니다. <b>힌트 1</b>은 정답과 문맥이 100번째로 가까운 단어와 유사도(%), <b>힌트 2</b>는 정답의 글자 수를 알려줍니다.</p>
       <p>오늘의 롤붕맨틀을 <b>맞히면</b> 닉네임을 등록해 오늘의 리더보드에 오를 수 있습니다. 리더보드는 무료 공유 저장소(textdb.online)에 날짜별 키로 저장되고, 서버로 보내는 건 닉네임·시도 횟수·힌트 수·등록 시각뿐입니다. 포기한 판은 리더보드에 오르지 않습니다.</p>
     </div>
   </section>
@@ -813,7 +814,18 @@ function todayKey(){
   catch(e){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
 }
 function hash32(s){ var h=2166136261; for(var i=0;i<s.length;i++){ h ^= s.charCodeAt(i); h = (h * 16777619) >>> 0; } return h; }
-function dailyWord(){ return POOL[hash32('lolbung-manjle-'+todayKey()) % POOL.length].w; }
+/* 날짜별 정답 지정 (오늘의 롤붕맨틀). 지정한 날만 아래 단어를 쓰고, 나머지 날짜는 기존 해시 선택 그대로.
+   단, 사전(WIDX)에 있는 단어일 때만 적용한다. */
+var DAILY_OVERRIDES = {'2026-12-23': '육사시미'};
+function dailyWord(){
+  var tk = todayKey();
+  if(Object.prototype.hasOwnProperty.call(DAILY_OVERRIDES, tk)){
+    var ow = DAILY_OVERRIDES[tk];
+    if(WIDX.has(ow)) return ow;
+  }
+  return POOL[hash32('lolbung-manjle-'+tk) % POOL.length].w;
+}
+var MAX_HINTS = 2;
 function randWord(){ return POOL[Math.floor(Math.random()*POOL.length)].w; }
 
 var G = null;
@@ -829,7 +841,7 @@ function serialize(g){ return {word:g.word, guesses:g.guesses, solved:g.solved, 
 function applySaved(g, s){
   if(!s || s.word!==g.word) return false;
   g.guesses = s.guesses || []; g.solved = !!s.solved; g.gaveUp = !!s.gaveUp;
-  g.hintsUsed = s.hintsUsed || 0; g.counted = !!s.counted;
+  g.hintsUsed = Math.min(MAX_HINTS, Math.max(0, s.hintsUsed || 0)); g.counted = !!s.counted;
   return true;
 }
 function persist(){
@@ -858,6 +870,15 @@ function setMode(mode){
   if(mode==='daily'){
     var w = dailyWord(); G = newGame('daily', w);
     var saved = ST2.dailyDate===todayKey() ? ST2.daily : null;
+    if(saved && saved.word !== w){
+      /* 정답이 바뀐 날(날짜별 정답 지정 등): 옛 정답 기준으로 저장된 추측·힌트·등록 상태를 깨끗이 버린다 */
+      ST2.daily = null; saveST(); saved = null;
+      try{
+        var meOld = loadLbMe(); var tkOld = todayKey();
+        if(meOld && meOld.date === tkOld){ localStorage.removeItem('lolbung_mantle_lb_me'); localStorage.removeItem('lolbung_mantle_lb_cache_' + tkOld); }
+        LB_LAST = []; LB_LOADED_DATE = '';
+      }catch(e){}
+    }
     applySaved(G, saved);
     renderPlay(); 
   } else if(mode==='random'){
@@ -937,12 +958,14 @@ function renderPlay(){
   var daily = G.mode==='daily';
   $('playBanner').textContent = daily ? ('☀️ 오늘의 롤붕맨틀 · ' + todayKey()) : '🎲 무작위 한 판';
   $('playSub').textContent = '출제 풀 '+POOL.length+'개 중 하나 · 시도 ' + G.guesses.length + '회';
-  $('hintBtn').disabled = G.solved || G.gaveUp;
+  $('hintBtn').disabled = G.solved || G.gaveUp || G.hintsUsed >= MAX_HINTS;
   $('giveBtn').disabled = G.solved || G.gaveUp;
   $('guessBtn').disabled = G.solved || G.gaveUp;
   $('guessInput').disabled = G.solved || G.gaveUp;
   $('shareBtn').disabled = !(G.solved || G.gaveUp);
-  $('hintBtn').textContent = G.hintsUsed>0 ? ('💡 힌트 더 받기 ('+G.hintsUsed+')') : '💡 힌트 받기';
+  if(G.hintsUsed >= MAX_HINTS) $('hintBtn').textContent = '💡 힌트 모두 사용 ('+MAX_HINTS+'/'+MAX_HINTS+')';
+  else if(G.hintsUsed > 0) $('hintBtn').textContent = '💡 힌트 더 받기 ('+G.hintsUsed+'/'+MAX_HINTS+')';
+  else $('hintBtn').textContent = '💡 힌트 받기';
 
   // hint boxes
   var hs = buildHints();
@@ -985,13 +1008,21 @@ function rankText(rank){
   return fmtNum(rank)+'위';
 }
 function buildHints(){
-  var p = POOLMAP.get(G.word) || null;
+  /* 힌트는 최대 2개: (1) 유사도 100위 이웃 단어 + 소수 둘째 자리 %, (2) 정답 글자 수.
+     두 번째 이웃 단어·마스킹 발췌 같은 다른 힌트는 내보내지 않는다. */
+  var cs = computeSims(G.wi);
+  var nb = -1, k = 0;
+  for(var i=0;i<cs.order.length;i++){
+    var j = cs.order[i];
+    if(j === G.wi) continue;                  /* 정답 자신은 제외 */
+    if(k === 99){ nb = j; break; }            /* 정답 제외 랭킹의 100번째(index 99) */
+    k++;
+  }
   var hs = [];
-  if(p && p.hints[0]) hs.push('비슷한 단어: <b>'+esc(p.hints[0].w)+'</b> (유사도 '+pctOf(p.hints[0].sim)+'% · '+fmtNum(p.hints[0].rank)+'위)');
-  if(p && p.masked[0]) hs.push('톡방 발췌: “'+esc(p.masked[0].text)+'” <span style="color:var(--text3)">— '+esc(p.masked[0].spk)+', '+esc(p.masked[0].date)+' · ○는 정답</span>');
-  if(p && p.hints[1]) hs.push('또 다른 이웃 단어: <b>'+esc(p.hints[1].w)+'</b> (유사도 '+pctOf(p.hints[1].sim)+'%)');
-  if(p && p.masked[1]) hs.push('또 다른 발췌: “'+esc(p.masked[1].text)+'” <span style="color:var(--text3)">— '+esc(p.masked[1].spk)+'</span>');
-  hs.push('정답은 <b>'+G.word.length+'글자</b>이고, 톡방에서 <b>'+fmtNum(p?p.df:0)+'개 메시지</b>에 등장했어');
+  hs.push(nb >= 0
+    ? ('💡 힌트 1: 유사도 100위 단어 「'+esc(WORDS[nb])+'」 ('+pctOf(cs.sims[nb])+'%)')
+    : '💡 힌트 1: 유사도 100위 단어를 찾지 못했어');
+  hs.push('💡 힌트 2: 정답은 <b>'+G.word.length+'글자</b>예요.');
   return hs;
 }
 
@@ -1057,9 +1088,8 @@ function finish(){
 }
 $('guessBtn').addEventListener('click', function(){ submitGuess($('guessInput').value); });
 $('hintBtn').addEventListener('click', function(){
-  if(!G) return;
-  var hs = buildHints();
-  if(G.hintsUsed >= hs.length){ msg('힌트를 다 썼어! 이제 네 힘으로…'); return; }
+  if(!G || G.solved || G.gaveUp) return;
+  if(G.hintsUsed >= MAX_HINTS){ msg('힌트를 다 썼어! 이제 네 힘으로…'); return; }
   G.hintsUsed += 1; persist(); renderPlay(); msg('');
 });
 $('giveBtn').addEventListener('click', function(){
@@ -1126,7 +1156,13 @@ function cleanNick(raw){
   return String(raw == null ? '' : raw).replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 12);
 }
 function loadLbMe(){
-  try{ var o = JSON.parse(localStorage.getItem('lolbung_mantle_lb_me') || 'null'); return (o && typeof o === 'object') ? o : null; }catch(e){ return null; }
+  try{
+    var o = JSON.parse(localStorage.getItem('lolbung_mantle_lb_me') || 'null');
+    if(!(o && typeof o === 'object')) return null;
+    /* 오늘 기록인데 정답 단어가 바뀌었으면(날짜별 정답 지정 등) 옛 정답 기준 등록이므로 무효 처리 */
+    if(o.date === todayKey() && o.word && o.word !== dailyWord()) return null;
+    return o;
+  }catch(e){ return null; }
 }
 function saveLbMe(o){ try{ localStorage.setItem('lolbung_mantle_lb_me', JSON.stringify(o)); }catch(e){} }
 function loadLbCache(){
@@ -1141,7 +1177,8 @@ function lbNorm(list){
     var nick = cleanNick(en.nick);
     var tries = parseInt(en.tries, 10), hints = parseInt(en.hints, 10), at = Number(en.at);
     if(!id || !nick || !(tries >= 1 && tries <= 999)) return;
-    if(!(hints >= 0 && hints <= 99)) hints = 0;
+    if(isNaN(hints) || hints < 0) hints = 0;
+    if(hints > MAX_HINTS) hints = MAX_HINTS;
     if(!(at > 0)) at = 0;
     out.push({id:id, nick:nick, tries:tries, hints:hints, at:at});
   });
@@ -1310,7 +1347,7 @@ function lbRegister(){
     var base = remote ? lbNorm(remote.entries) : lbNorm(loadLbCache());
     var merged = lbMerge(base, [entry]);
     if(remote === null){
-      saveLbMe({date:tk, entry:entry, pending:true}); saveLbCache(merged);
+      saveLbMe({date:tk, entry:entry, pending:true, word:G.word}); saveLbCache(merged);
       LB_BUSY = false; if($('lbReg')) $('lbReg').disabled = false;
       renderLb(merged); updateLbForm();
       lbStatus('지금은 서버에 연결이 안 돼 — 이 기기에 저장해뒀어. 잠시 뒤 ↻ 새로고침을 눌러 다시 등록해줘.', 'err');
@@ -1320,14 +1357,14 @@ function lbRegister(){
       LB_BUSY = false; if($('lbReg')) $('lbReg').disabled = false;
       if(ok){
         LB_ONLINE = true;
-        saveLbMe({date:tk, entry:entry, pending:false});
+        saveLbMe({date:tk, entry:entry, pending:false, word:G.word});
         saveLbCache(merged);
         renderLb(merged); updateLbForm();
         var r = lbRankOf(merged, entry.id);
         lbStatus('오늘 기록 등록 완료! ' + entry.nick + ' · ' + entry.tries + '트' + (entry.hints ? ' · ' + entry.hints + '힌트' : '') + (r ? ' · 현재 ' + r + '위' : ''), 'ok');
         toast(r === 1 ? '🥇 오늘의 1위로 등록됐어!' : (r ? '리더보드 ' + r + '위로 등록됐어!' : '등록 완료!'));
       } else {
-        saveLbMe({date:tk, entry:entry, pending:true});
+        saveLbMe({date:tk, entry:entry, pending:true, word:G.word});
         updateLbForm();
         lbStatus('등록에 실패했어 — 잠시 후 「기록 등록」을 다시 눌러줘. (기기에는 저장해뒀어)', 'err');
       }
